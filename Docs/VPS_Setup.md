@@ -5,16 +5,16 @@
 Run this command directly in your Windows Terminal / PowerShell to log in to the VPS:
 
 ```bash
-ssh root@144.79.218.241
+ssh root@35.200.130.118
 # or with explicit key
-ssh -i C:\Users\mdikr\.ssh\id_rsa root@144.79.218.241
+ssh -i C:\Users\mdikr\.ssh\id_rsa root@35.200.130.118
 ```
 
 ---
 
 ## 1. VPS Server Specifications
 
-- **Host / IP Address:** `144.79.218.241`
+- **Host / IP Address:** `35.200.130.118`
 - **SSH Port:** `22`
 - **User:** `root`
 - **OS:** `Ubuntu 24.04.3 LTS (Noble Numbat)`
@@ -47,17 +47,17 @@ ssh -i C:\Users\mdikr\.ssh\id_rsa root@144.79.218.241
 1. `christian.ns.cloudflare.com`
 2. `laila.ns.cloudflare.com`
 
-### Configured DNS Records (Target IP: `144.79.218.241`)
+### Configured DNS Records (Target IP: `35.200.130.118`)
 
 | Type  | Record Name | Target IP | Description |
 | :---- | :--- | :--- | :--- |
-| **A** | `admin` (`admin.monsuralitravels.com`) | `144.79.218.241` | Standalone Admin Dashboard SPA |
-| **A** | `dashboard` (`dashboard.monsuralitravels.com`) | `144.79.218.241` | Client ERP Main Dashboard SPA |
-| **A** | `api` (`api.monsuralitravels.com`) | `144.79.218.241` | Primary Backend REST API |
-| **A** | `@` (`monsuralitravels.com`) | `144.79.218.241` | Root Domain / Landing Website |
-| **A** | `www` (`www.monsuralitravels.com`) | `144.79.218.241` | WWW Subdomain |
-| **A** | `server` (`server.monsuralitravels.com`) | `144.79.218.241` | Server Alias |
-| **A** | `service` (`service.monsuralitravels.com`) | `144.79.218.241` | Service Alias |
+| **A** | `admin` (`admin.monsuralitravels.com`) | `35.200.130.118` | Standalone Admin Dashboard SPA |
+| **A** | `dashboard` (`dashboard.monsuralitravels.com`) | `35.200.130.118` | Client ERP Main Dashboard SPA |
+| **A** | `api` (`api.monsuralitravels.com`) | `35.200.130.118` | Primary Backend REST API |
+| **A** | `@` (`monsuralitravels.com`) | `35.200.130.118` | Root Domain / Landing Website |
+| **A** | `www` (`www.monsuralitravels.com`) | `35.200.130.118` | WWW Subdomain |
+| **A** | `server` (`server.monsuralitravels.com`) | `35.200.130.118` | Server Alias |
+| **A** | `service` (`service.monsuralitravels.com`) | `35.200.130.118` | Service Alias |
 
 ---
 

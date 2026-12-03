@@ -81,18 +81,6 @@ ssh mat-server "cd /opt/monsuralitravels && make status"
 
 ---
 
-## 1.2. Previous VPS Server (Backup Standby)
-
-| Field       | Value                  |
-| :---------- | :--------------------- |
-| **IP**      | `144.79.218.241`       |
-| **User**    | `root`                 |
-| **Port**    | `22`                   |
-| **SSH Shortcut** | `ssh mat-old-vps` |
-| **Project Path** | `/opt/monsuralitravels` |
-
----
-
 ## 2. cPanel Web Hosting (Email Server)
 
 | Field             | Value                                    |
@@ -210,15 +198,15 @@ SMTP_FROM=info@plexivia.com
 
 ### ▶ VPS-এ Build ও Deploy দিতে হলে
 ```bash
-ssh -i C:\Users\mdikr\.ssh\id_rsa root@144.79.218.241 "cd /opt/monsuralitravels && make deploy"
+ssh -i C:\Users\mdikr\.ssh\id_rsa root@35.200.130.118 "cd /opt/monsuralitravels && make deploy"
 ```
 
 ### ▶ শুধু Backend রিস্টার্ট করতে হলে
 ```bash
-ssh -i C:\Users\mdikr\.ssh\id_rsa root@144.79.218.241 "cd /opt/monsuralitravels && make restart-bg"
+ssh -i C:\Users\mdikr\.ssh\id_rsa root@35.200.130.118 "cd /opt/monsuralitravels && make restart-bg"
 ```
 
 ### ▶ Backend Logs দেখতে হলে
 ```bash
-ssh -i C:\Users\mdikr\.ssh\id_rsa root@144.79.218.241 "cd /opt/monsuralitravels && make logs-bg"
+ssh -i C:\Users\mdikr\.ssh\id_rsa root@35.200.130.118 "cd /opt/monsuralitravels && make logs-bg"
 ```

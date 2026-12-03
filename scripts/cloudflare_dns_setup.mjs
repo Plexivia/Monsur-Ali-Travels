@@ -1,6 +1,6 @@
 const CF_API_TOKEN = process.env.CF_API_TOKEN;
 const DOMAIN = process.env.CF_DOMAIN || 'monsuralitravels.com';
-const VPS_IP = process.env.VPS_IP || '144.79.218.241';
+const VPS_IP = process.env.VPS_IP || '35.200.130.118';
 
 if (!CF_API_TOKEN) {
   console.error('❌ Please provide CF_API_TOKEN environment variable. Example: CF_API_TOKEN=your_token node scripts/cloudflare_dns_setup.mjs');
